@@ -1,0 +1,274 @@
+/* Infrastructure Page Styles */
+
+.infrastructure {
+  padding-top: 80px;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, var(--primary-navy), var(--primary-blue));
+  color: var(--white);
+  padding: var(--space-3xl) 0;
+  text-align: center;
+}
+
+.heroContent h1 {
+  font-size: var(--text-5xl);
+  margin-bottom: var(--space-lg);
+  color: var(--white);
+}
+
+.heroContent p {
+  font-size: var(--text-lg);
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Section Header */
+.sectionHeader {
+  text-align: center;
+  margin-bottom: var(--space-3xl);
+}
+
+.sectionHeader h2 {
+  font-size: var(--text-4xl);
+  margin-bottom: var(--space-md);
+  color: var(--primary-navy);
+}
+
+.sectionHeader p {
+  font-size: var(--text-lg);
+  color: var(--medium-gray);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Facilities */
+.facilities {
+  background: var(--white);
+}
+
+.facilitiesGrid {
+  gap: var(--space-2xl);
+}
+
+.facilityCard {
+  background: var(--light-gray);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  transition: var(--transition-normal);
+  border: 2px solid transparent;
+}
+
+.facilityCard:hover {
+  border-color: var(--accent-gold);
+  background: var(--white);
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.facilityIcon {
+  font-size: var(--text-4xl);
+  color: var(--primary-blue);
+  margin-bottom: var(--space-lg);
+  transition: var(--transition-normal);
+}
+
+.facilityCard:hover .facilityIcon {
+  color: var(--accent-gold);
+  transform: scale(1.1);
+}
+
+.facilityCard h3 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-sm);
+  color: var(--primary-navy);
+}
+
+.facilityArea {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  color: var(--accent-gold);
+  margin-bottom: var(--space-md);
+}
+
+.facilityCard p {
+  color: var(--medium-gray);
+  margin-bottom: var(--space-lg);
+  line-height: 1.6;
+}
+
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.featureList li {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--space-sm);
+  color: var(--text-dark);
+  font-size: var(--text-sm);
+}
+
+.checkIcon {
+  color: var(--success-green);
+  margin-right: var(--space-sm);
+  font-size: var(--text-xs);
+}
+
+/* Equipment */
+.equipment {
+  background: var(--light-gray);
+}
+
+.equipmentGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+.equipmentCard {
+  background: var(--white);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition-normal);
+}
+
+.equipmentCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.equipmentCount {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--accent-gold);
+  margin-bottom: var(--space-sm);
+}
+
+.equipmentCard h4 {
+  font-size: var(--text-base);
+  margin-bottom: var(--space-sm);
+  color: var(--primary-navy);
+}
+
+.equipmentCard p {
+  color: var(--medium-gray);
+  font-size: var(--text-sm);
+  margin: 0;
+}
+
+/* Sustainability */
+.sustainability {
+  background: var(--white);
+}
+
+.sustainabilityGrid {
+  gap: var(--space-2xl);
+}
+
+.sustainabilityCard {
+  background: linear-gradient(135deg, var(--primary-blue), var(--primary-navy));
+  color: var(--white);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  transition: var(--transition-normal);
+}
+
+.sustainabilityCard:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.sustainabilityIcon {
+  font-size: var(--text-3xl);
+  color: var(--accent-gold);
+  margin-bottom: var(--space-lg);
+}
+
+.sustainabilityCard h3 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-md);
+  color: var(--white);
+}
+
+.sustainabilityCard p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: var(--text-sm);
+}
+
+/* CTA */
+.cta {
+  background: linear-gradient(135deg, var(--accent-gold), var(--accent-light-gold));
+  color: var(--white);
+}
+
+.ctaContent {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.ctaContent h2 {
+  font-size: var(--text-4xl);
+  margin-bottom: var(--space-md);
+  color: var(--white);
+}
+
+.ctaContent p {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-2xl);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.btnIcon {
+  margin-left: var(--space-sm);
+  transition: var(--transition-fast);
+}
+
+.btn:hover .btnIcon {
+  transform: translateX(4px);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .facilitiesGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .equipmentGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .sustainabilityGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .heroContent h1 {
+    font-size: var(--text-4xl);
+  }
+  
+  .equipmentGrid,
+  .sustainabilityGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .sectionHeader h2 {
+    font-size: var(--text-3xl);
+  }
+  
+  .ctaContent h2 {
+    font-size: var(--text-3xl);
+  }
+}

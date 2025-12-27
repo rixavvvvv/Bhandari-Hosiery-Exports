@@ -1,0 +1,198 @@
+/* Header Component Styles */
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  transition: var(--transition-normal);
+}
+
+.header.scrolled {
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: var(--shadow-md);
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm) 0;
+}
+
+/* Logo Styles */
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--primary-navy);
+  font-weight: var(--font-bold);
+}
+
+.logoIcon {
+  font-size: var(--text-2xl);
+  color: var(--accent-gold);
+  margin-right: var(--space-sm);
+}
+
+.logoText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.companyName {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  font-family: var(--font-heading);
+}
+
+.companyTagline {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--accent-gold);
+  letter-spacing: 0.5px;
+}
+
+/* Navigation Styles */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.navLink {
+  position: relative;
+  padding: var(--space-sm) 0;
+  color: var(--text-dark);
+  font-weight: var(--font-medium);
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+.navLink:hover {
+  color: var(--accent-gold);
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-gold), var(--accent-light-gold));
+  transition: var(--transition-normal);
+  transform: translateX(-50%);
+}
+
+.navLink:hover::after,
+.navLink.active::after {
+  width: 100%;
+}
+
+.navLink.active {
+  color: var(--accent-gold);
+}
+
+/* Header CTA */
+.headerCta {
+  display: flex;
+  align-items: center;
+}
+
+/* Mobile Menu Toggle */
+.menuToggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: var(--text-xl);
+  color: var(--primary-navy);
+  cursor: pointer;
+  padding: var(--space-xs);
+  border-radius: var(--radius-sm);
+  transition: var(--transition-fast);
+}
+
+.menuToggle:hover {
+  background: var(--light-gray);
+}
+
+/* Mobile Navigation */
+.mobileNav {
+  display: none;
+  flex-direction: column;
+  background: var(--white);
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding: var(--space-lg) 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--transition-normal) ease-in-out;
+}
+
+.mobileNav.open {
+  max-height: 500px;
+}
+
+.mobileNavLink {
+  padding: var(--space-md) 0;
+  color: var(--text-dark);
+  font-weight: var(--font-medium);
+  text-decoration: none;
+  border-bottom: 1px solid var(--light-gray);
+  transition: var(--transition-fast);
+}
+
+.mobileNavLink:hover {
+  color: var(--accent-gold);
+  padding-left: var(--space-sm);
+}
+
+.mobileNavLink.active {
+  color: var(--accent-gold);
+  font-weight: var(--font-semibold);
+}
+
+.mobileCta {
+  margin-top: var(--space-lg);
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .nav {
+    gap: var(--space-lg);
+  }
+  
+  .navLink {
+    font-size: var(--text-sm);
+  }
+}
+
+@media (max-width: 768px) {
+  .nav,
+  .headerCta {
+    display: none;
+  }
+  
+  .menuToggle,
+  .mobileNav {
+    display: flex;
+  }
+  
+  .logoText {
+    font-size: var(--text-sm);
+  }
+  
+  .companyName {
+    font-size: var(--text-lg);
+  }
+  
+  .companyTagline {
+    font-size: var(--text-xs);
+  }
+}

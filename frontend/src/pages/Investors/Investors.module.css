@@ -1,0 +1,344 @@
+/* Investors Page Styles */
+
+.investors {
+  padding-top: 80px;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, var(--primary-navy), var(--primary-blue));
+  color: var(--white);
+  padding: var(--space-3xl) 0;
+  text-align: center;
+}
+
+.heroContent h1 {
+  font-size: var(--text-5xl);
+  margin-bottom: var(--space-lg);
+  color: var(--white);
+}
+
+.heroContent p {
+  font-size: var(--text-lg);
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Section Header */
+.sectionHeader {
+  text-align: center;
+  margin-bottom: var(--space-3xl);
+}
+
+.sectionHeader h2 {
+  font-size: var(--text-4xl);
+  margin-bottom: var(--space-md);
+  color: var(--primary-navy);
+}
+
+.sectionHeader p {
+  font-size: var(--text-lg);
+  color: var(--medium-gray);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Financial Highlights */
+.highlights {
+  background: var(--white);
+}
+
+.highlightsGrid {
+  gap: var(--space-2xl);
+}
+
+.highlightCard {
+  background: linear-gradient(135deg, var(--accent-gold), var(--accent-light-gold));
+  color: var(--white);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  transition: var(--transition-normal);
+}
+
+.highlightCard:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.highlightIcon {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-lg);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.highlightValue {
+  font-size: var(--text-4xl);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--space-sm);
+  color: var(--white);
+}
+
+.highlightLabel {
+  font-size: var(--text-base);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Investment Strengths */
+.strengths {
+  background: var(--light-gray);
+}
+
+.strengthsGrid {
+  gap: var(--space-2xl);
+}
+
+.strengthCard {
+  background: var(--white);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-xl);
+  transition: var(--transition-normal);
+  border: 2px solid transparent;
+}
+
+.strengthCard:hover {
+  border-color: var(--accent-gold);
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.strengthIcon {
+  font-size: var(--text-3xl);
+  color: var(--primary-blue);
+  margin-bottom: var(--space-lg);
+  transition: var(--transition-normal);
+}
+
+.strengthCard:hover .strengthIcon {
+  color: var(--accent-gold);
+  transform: scale(1.1);
+}
+
+.strengthCard h3 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-md);
+  color: var(--primary-navy);
+}
+
+.strengthCard p {
+  color: var(--medium-gray);
+  line-height: 1.6;
+}
+
+/* Investment Opportunities */
+.opportunities {
+  background: var(--white);
+}
+
+.opportunitiesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+}
+
+.opportunityCard {
+  background: var(--light-gray);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-xl);
+  border-left: 6px solid var(--accent-gold);
+  transition: var(--transition-normal);
+}
+
+.opportunityCard:hover {
+  background: var(--white);
+  box-shadow: var(--shadow-lg);
+  transform: translateX(8px);
+}
+
+.opportunityCard h3 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-md);
+  color: var(--primary-navy);
+}
+
+.opportunityCard p {
+  color: var(--medium-gray);
+  margin-bottom: var(--space-lg);
+  line-height: 1.6;
+}
+
+.opportunityDetails {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+.investmentAmount,
+.expectedReturns {
+  padding: var(--space-md);
+  background: var(--white);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.investmentAmount strong,
+.expectedReturns strong {
+  color: var(--primary-blue);
+  font-size: var(--text-sm);
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+/* Reports & Downloads */
+.reports {
+  background: var(--light-gray);
+}
+
+.reportsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-lg);
+}
+
+.reportCard {
+  background: var(--white);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  transition: var(--transition-normal);
+  box-shadow: var(--shadow-sm);
+}
+
+.reportCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.downloadIcon {
+  font-size: var(--text-2xl);
+  color: var(--accent-gold);
+  flex-shrink: 0;
+}
+
+.reportInfo {
+  flex-grow: 1;
+}
+
+.reportInfo h4 {
+  font-size: var(--text-base);
+  margin-bottom: var(--space-xs);
+  color: var(--primary-navy);
+}
+
+.reportInfo p {
+  color: var(--medium-gray);
+  font-size: var(--text-sm);
+  margin: 0;
+}
+
+.downloadBtn {
+  background: var(--primary-blue);
+  color: var(--white);
+  border: none;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.downloadBtn:hover {
+  background: var(--primary-navy);
+}
+
+/* Call to Action */
+.cta {
+  background: linear-gradient(135deg, var(--primary-blue), var(--primary-navy));
+  color: var(--white);
+}
+
+.ctaContent {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.ctaContent h2 {
+  font-size: var(--text-4xl);
+  margin-bottom: var(--space-md);
+  color: var(--white);
+}
+
+.ctaContent p {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-2xl);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.ctaActions {
+  display: flex;
+  gap: var(--space-lg);
+  justify-content: center;
+  align-items: center;
+}
+
+.btnIcon {
+  margin-left: var(--space-sm);
+  transition: var(--transition-fast);
+}
+
+.btn:hover .btnIcon {
+  transform: translateX(4px);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .highlightsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .strengthsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroContent h1 {
+    font-size: var(--text-4xl);
+  }
+  
+  .highlightsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .reportsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .opportunityDetails {
+    grid-template-columns: 1fr;
+  }
+  
+  .ctaActions {
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+  
+  .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .sectionHeader h2 {
+    font-size: var(--text-3xl);
+  }
+  
+  .ctaContent h2 {
+    font-size: var(--text-3xl);
+  }
+}
